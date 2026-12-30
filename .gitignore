@@ -1,0 +1,7 @@
+# Anthropic software and build outputs: not stored in the repository
+*.deb
+*.flatpak
+# Downloaded files and temporary files for option 2
+option-2-manual/vendor/*
+!option-2-manual/vendor/.gitkeep
+option-2-manual/work/
